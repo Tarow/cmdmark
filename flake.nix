@@ -57,7 +57,7 @@
                 ./internal
               ];
             };
-            vendorHash = "sha256-lS8WZfEDS6wcPh4yii4YG0U6Ak2PmpraCqSEfe/mmZM=";
+            vendorHash = "sha256-lRbJQIKH24JFNvC4YQjoRKGLAJ8dxkWT1yj6SBmadWg=";
             meta.mainProgram = "cmdmark";
           };
         });
