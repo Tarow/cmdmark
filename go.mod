@@ -1,10 +1,10 @@
 module github.com/tarow/cmdmark
 
-go 1.24.6
+go 1.26
 
 require (
 	github.com/junegunn/fzf v0.77.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.17.1
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
